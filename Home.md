@@ -1,0 +1,2 @@
+**Fear Of The Dark**
+Fear Of The Dark is a survival game not yet released, being developed by indie developers, Exploratory Studios, founded by Davis Last and Matteo Ruscitti. The main premise of the game is to purify the darkness that is purging and eradicating life. The character must travel through different time zones and evolve by themselves, with their technology advancing as time does. The game is currently in "Pre Pre Pre Alpha."
